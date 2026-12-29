@@ -1,0 +1,1 @@
+export default {content:["./index.html","./src/**/*.tsx"],theme:{extend:{colors:{sea:"#0f2a3a",chart:"#e8e4d4",brass:"#c79a3b",seal:"#9e3b2f"},fontFamily:{title:['"IM Fell English"',"serif"],body:['"Source Sans 3"',"sans-serif"]}}},plugins:[]};
