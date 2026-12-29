@@ -1,0 +1,5 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body{@apply bg-sea text-chart font-body}
+h1,h2{@apply font-title}
+.btn{@apply rounded bg-brass px-5 py-3 font-semibold text-sea disabled:opacity-50}
+.field{@apply w-full rounded border border-brass bg-chart p-3 text-sea}
